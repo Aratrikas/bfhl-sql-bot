@@ -1,0 +1,13 @@
+bfhl:
+  name: "Harini L"
+  regNo: "22BRS1369"         
+  email: "harini.l2022@vitstudent.ac.in"
+
+endpoints:
+  generate: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web.reactive.function.client: DEBUG  
